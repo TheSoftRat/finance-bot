@@ -1,0 +1,15 @@
+# Ignore virtual environments
+venv_finance/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large data or model files
+*.h5
+*.pkl
+*.pt
+*.dll
